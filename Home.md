@@ -4,7 +4,7 @@ Hello! its MokiGanG's offical Terms Of service!
 
 1-Dm Advertising
 
-Our bot can use to send other user's message, but we can not allow to user's to use our bot for dm advertising.
+Our bot can use to send for message other users, but we can not allow to use our bot for dm advertising.
 
 2-money purchases
 
