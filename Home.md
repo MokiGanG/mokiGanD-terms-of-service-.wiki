@@ -15,6 +15,7 @@ Were not doing money purchases in our bot,theres special commands here but they 
 Our bot is made for fun,Chat,Aıchat,Moderating, not for spam! Do not use bot for spam and other things like that
 
 4-server crack
+
 Still,our bot not made for that,don't use it in that way!
 
 Thats all.
