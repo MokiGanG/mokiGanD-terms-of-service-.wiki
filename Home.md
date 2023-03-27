@@ -18,4 +18,9 @@ Our bot is made for fun,Chat,Aıchat,Moderating, not for spam! Do not use bot fo
 
 Still,our bot not made for that,don't use it in that way!
 
+5-Bot Moderating System
+
+Yeah,we have a moderating System,thats allows admin's to ban/kick or mute user's but if you give that permission to a bad person,and that person use our bot to destroy server, its not our buisness, its your fault!!
+
+
 Thats all.
